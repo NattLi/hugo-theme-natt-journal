@@ -1,0 +1,21 @@
+{{- $journal := .Site.Params.journal | default dict -}}
+<!DOCTYPE html>
+<html lang="{{ .Site.Language.Lang }}" dir="{{ $journal.direction | default `ltr` }}">
+    <head>
+        {{- partial "head/head.html" . -}}
+        {{- partial "journal/palette.html" . -}}
+        {{- block "head" . -}}{{ end }}
+    </head>
+    <body class="journal-site {{ block `body-class` . }}{{ end }}">
+        {{- partial "head/colorScheme" . -}}
+        <a class="skip-link" href="#main-content">{{ T "journalSkipToContent" }}</a>
+        {{ partial "site-header.html" . }}
+        <div class="site-layout">
+            <main class="main" id="main-content">
+                {{- block "main" . }}{{- end }}
+            </main>
+            {{- block "right-sidebar" . -}}{{ end }}
+        </div>
+        {{ partial "footer/include.html" . }}
+    </body>
+</html>

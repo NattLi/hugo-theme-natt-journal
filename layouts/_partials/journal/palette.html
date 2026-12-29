@@ -1,0 +1,25 @@
+{{ $journal := .Site.Params.journal | default dict }}
+{{ $colors := $journal.colors | default dict }}
+{{ $dark := $journal.darkcolors | default dict }}
+{{ $radius := 14 }}
+{{ if isset $journal "imageradius" }}{{ $radius = int $journal.imageradius }}{{ end }}
+{{ if lt $radius 0 }}{{ $radius = 14 }}{{ end }}
+{{ $lightInk := partial "journal/color.html" (dict "Value" $colors.ink "Default" "#163728") }}
+{{ $lightMuted := partial "journal/color.html" (dict "Value" $colors.muted "Default" "#54685a") }}
+{{ $lightLine := partial "journal/color.html" (dict "Value" $colors.line "Default" "#dce5d9") }}
+{{ $lightAccent := partial "journal/color.html" (dict "Value" $colors.accent "Default" "#bbec55") }}
+{{ $lightAccentInk := partial "journal/color.html" (dict "Value" $colors.accentink "Default" "#285b2b") }}
+{{ $lightBackground := partial "journal/color.html" (dict "Value" $colors.background "Default" "#ffffff") }}
+{{ $lightHeader := partial "journal/color.html" (dict "Value" $colors.header "Default" $lightBackground) }}
+{{ $lightContrast := partial "journal/color.html" (dict "Value" $colors.accentcontrast "Default" "#173724") }}
+{{ $darkInk := partial "journal/color.html" (dict "Value" $dark.ink "Default" "#e9f4e3") }}
+{{ $darkMuted := partial "journal/color.html" (dict "Value" $dark.muted "Default" "#b2c7b2") }}
+{{ $darkLine := partial "journal/color.html" (dict "Value" $dark.line "Default" "#47634c") }}
+{{ $darkAccent := partial "journal/color.html" (dict "Value" $dark.accent "Default" "#bbec55") }}
+{{ $darkAccentInk := partial "journal/color.html" (dict "Value" $dark.accentink "Default" "#bbec55") }}
+{{ $darkBackground := partial "journal/color.html" (dict "Value" $dark.background "Default" "#192e21") }}
+{{ $darkHeader := partial "journal/color.html" (dict "Value" $dark.header "Default" "#213a2a") }}
+{{ $darkContrast := partial "journal/color.html" (dict "Value" $dark.accentcontrast "Default" "#173724") }}
+{{ $lightCSS := printf ":root{--journal-image-radius:%dpx;--journal-ink:%s;--journal-muted:%s;--journal-line:%s;--journal-accent:%s;--journal-accent-ink:%s;--journal-accent-contrast:%s;--body-background:%s;--journal-header:%s;}" $radius $lightInk $lightMuted $lightLine $lightAccent $lightAccentInk $lightContrast $lightBackground $lightHeader }}
+{{ $darkCSS := printf ":root[data-scheme=dark]{--journal-ink:%s;--journal-muted:%s;--journal-line:%s;--journal-accent:%s;--journal-accent-ink:%s;--journal-accent-contrast:%s;--body-background:%s;--journal-header:%s;}" $darkInk $darkMuted $darkLine $darkAccent $darkAccentInk $darkContrast $darkBackground $darkHeader }}
+<style>{{ printf "%s%s" $lightCSS $darkCSS | safeCSS }}</style>

@@ -1,0 +1,46 @@
+{{ define "body-class" }}journal-home{{ end }}
+
+{{ define "main" }}
+    {{ $journal := .Site.Params.journal | default dict }}
+    {{ $pages := partial "helper/pages.html" . }}
+    {{ $paginator := .Paginate $pages }}
+    {{ $entries := $paginator.Pages }}
+
+    {{ if eq $paginator.PageNumber 1 }}
+        <section class="journal-intro" aria-labelledby="journal-title">
+            <div class="journal-intro-label">
+                <span class="journal-pixel-mark" aria-hidden="true"></span>
+                {{ T "journalIntroLabel" }} <span>{{ T "journalIntroSecondary" }}</span>
+            </div>
+            <div class="journal-intro-body">
+                <h1 id="journal-title">{{ .Site.Title }}<span class="journal-title-dot" aria-hidden="true">.</span></h1>
+                {{ with ($journal.subtitle | default .Site.Params.description) }}<p>{{ . }}</p>{{ end }}
+            </div>
+        </section>
+        {{ $featured := where $entries "Params.featured" true }}
+        {{ with $featured }}
+            {{ $page := index . 0 }}
+            {{ partial "journal/feature.html" $page }}
+            {{ $entries = where $entries "RelPermalink" "ne" $page.RelPermalink }}
+        {{ end }}
+    {{ end }}
+
+    {{ with $entries }}
+        <section class="journal-recent" aria-labelledby="recent-title">
+            <div class="journal-section-heading">
+                {{ if eq $paginator.PageNumber 1 }}
+                    <h2 id="recent-title">{{ T "journalAllPosts" }}</h2>
+                    <span>{{ T "journalSelectedStories" }}</span>
+                {{ else }}
+                    <h2 id="recent-title">{{ T "journalMorePosts" }}</h2>
+                    <span>{{ T "journalMoreStories" }}</span>
+                {{ end }}
+            </div>
+            <div class="journal-grid">
+                {{ range . }}{{ partial "journal/entry.html" . }}{{ end }}
+            </div>
+        </section>
+    {{ end }}
+    {{ partial "pagination.html" . }}
+    {{ partialCached "footer/footer" . }}
+{{ end }}

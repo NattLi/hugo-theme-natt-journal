@@ -1,0 +1,7 @@
+{{ $color := .Default }}
+{{ with .Value }}
+    {{ if findRE `^#[0-9a-fA-F]{6}$` (printf "%v" .) }}
+        {{ $color = . }}
+    {{ end }}
+{{ end }}
+{{ return $color }}

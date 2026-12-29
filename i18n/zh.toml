@@ -1,0 +1,50 @@
+[journalSkipToContent]
+other = "跳到正文"
+
+[journalHome]
+other = "首页"
+
+[journalMainNavigation]
+other = "主导航"
+
+[journalToggleColorScheme]
+other = "切换明暗模式"
+
+[journalIntroLabel]
+other = "Personal journal"
+
+[journalIntroSecondary]
+other = "个人随笔"
+
+[journalAllPosts]
+other = "全部文章"
+
+[journalMorePosts]
+other = "更多文章"
+
+[journalSelectedStories]
+other = "Selected stories and notes"
+
+[journalMoreStories]
+other = "More stories and notes"
+
+[journalCategoriesAndTags]
+other = "文章分类和标签"
+
+[journalUncategorized]
+other = "随笔"
+
+[journalReadStory]
+other = "阅读全文"
+
+[journalPagination]
+other = "分页导航"
+
+[journalPreviousPage]
+other = "上一页"
+
+[journalNextPage]
+other = "下一页"
+
+[journalPageNumber]
+other = "第 %d 页"

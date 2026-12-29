@@ -1,0 +1,62 @@
+baseURL = "https://example.com/"
+title = "Field Journal"
+languageCode = "en-US"
+defaultContentLanguage = "en"
+enableRobotsTXT = true
+
+[[module.imports]]
+  path = "github.com/NattLi/hugo-theme-natt-journal"
+
+[pagination]
+  pagerSize = 6
+
+[outputs]
+  home = ["HTML", "RSS"]
+  page = ["HTML"]
+  section = ["HTML", "RSS"]
+
+[params]
+  mainSections = ["post"]
+  description = "A place for observations, places, and everyday ideas."
+
+  [params.journal]
+    subtitle = "A place for observations, places, and everyday ideas."
+    avatar = "images/journal-mark.svg"
+    imageRadius = 14
+
+  [params.colorScheme]
+    default = "auto"
+    toggle = true
+
+  [params.article]
+    toc = true
+    readingTime = true
+
+  [params.widgets]
+    page = [{ type = "toc" }]
+
+  [params.footer]
+    since = 2024
+    customText = "A small journal about the world around us."
+
+[menu]
+  [[menu.main]]
+    identifier = "home"
+    name = "Home"
+    pageRef = "/"
+    weight = 1
+  [[menu.main]]
+    identifier = "archives"
+    name = "Archives"
+    pageRef = "/archives"
+    weight = 2
+  [[menu.main]]
+    identifier = "search"
+    name = "Search"
+    pageRef = "/search"
+    weight = 3
+  [[menu.main]]
+    identifier = "about"
+    name = "About"
+    pageRef = "/about"
+    weight = 4

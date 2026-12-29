@@ -1,0 +1,19 @@
+{{ $image := partial "helper/image" (dict "Image" .Params.image "Resources" .Resources "Context" .) }}
+{{ $alt := .Params.imagealt | default "" }}
+<article class="journal-feature{{ if not $image }} journal-feature-text{{ end }}">
+    <a href="{{ .RelPermalink }}">
+        <div class="journal-feature-copy">
+            {{ partial "journal/meta.html" . }}
+            <h3>{{ .Title }}</h3>
+            {{ with .Description | default (.Summary | plainify | htmlUnescape | truncate 100) }}
+                <p>{{ . }}</p>
+            {{ end }}
+            <span class="journal-read-link">{{ T "journalReadStory" }} <span aria-hidden="true">↗</span></span>
+        </div>
+        {{ with $image }}
+            <div class="journal-feature-image">
+                {{ partial "journal/image.html" (dict "Image" . "Alt" $alt "Featured" true) }}
+            </div>
+        {{ end }}
+    </a>
+</article>

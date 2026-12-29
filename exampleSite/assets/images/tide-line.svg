@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" role="img" aria-label="Blue water and curved lines on a sandy shore">
+  <defs>
+    <pattern id="sand" width="17" height="17" patternUnits="userSpaceOnUse"><path d="M2 5h2m8 8h1" stroke="#977c53" stroke-opacity=".22" stroke-width="1.5"/></pattern>
+    <linearGradient id="sea" x2="1" y2="1"><stop stop-color="#4c8991"/><stop offset="1" stop-color="#85aaa5"/></linearGradient>
+  </defs>
+  <path fill="#d9c496" d="M0 0h1200v850H0z"/>
+  <path fill="url(#sand)" d="M0 0h1200v850H0z"/>
+  <path fill="#c7af80" d="M0 0h1200v358q-210 20-407 124T370 630Q170 681 0 786z"/>
+  <path fill="#e7d5a9" d="M0 0h1200v319q-192 16-418 125T367 589Q170 642 0 737z"/>
+  <path fill="#d5dbb9" d="M0 0h1200v285q-192 15-429 126T360 551Q145 604 0 688z"/>
+  <path fill="url(#sea)" d="M0 0h1200v251q-208 17-440 124T352 515Q147 561 0 639z"/>
+  <g fill="none" stroke="#b2cac1" stroke-opacity=".55" stroke-width="4">
+    <path d="M0 552q162-79 353-112t387-139q221-105 460-126"/>
+    <path d="M0 486q160-76 342-105t380-133q247-110 478-129"/>
+    <path d="M0 409q164-74 339-100t367-125Q943 77 1200 63"/>
+    <path d="M0 336q164-69 329-95t358-120Q908 22 1116 0"/>
+  </g>
+</svg>

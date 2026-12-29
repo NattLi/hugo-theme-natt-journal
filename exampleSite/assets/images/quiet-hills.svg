@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" role="img" aria-label="Layered green hills at sunset">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e8dba7"/><stop offset="1" stop-color="#f4e9bd"/></linearGradient>
+    <pattern id="grain" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M1 2h1m5 6h1m3-5h1" stroke="#223c2c" stroke-opacity=".12" stroke-width="1"/></pattern>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1200v850H0z"/>
+  <circle cx="875" cy="190" r="91" fill="#f7f0ce"/>
+  <path fill="#a7b58a" d="M0 417Q170 269 340 349T660 335Q832 250 1015 356t185 8v486H0z"/>
+  <path fill="#768f66" d="M0 490q177-76 309-50t250-41q178-100 347-28t294 29v450H0z"/>
+  <path fill="#4c714b" d="M0 465q170-49 344 50t311 14q241-140 545-86v407H0z"/>
+  <path fill="#31543a" d="M0 579q146-58 312 19t323 19q218-112 565-96v329H0z"/>
+  <path fill="#223f30" d="M0 674q183-83 347-18t362 28q240-83 491-80v246H0z"/>
+  <path fill="url(#grain)" d="M0 0h1200v850H0z"/>
+</svg>

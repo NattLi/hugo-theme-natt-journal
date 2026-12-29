@@ -1,0 +1,26 @@
+{{ $image := .Image }}
+{{ $resource := $image.Resource }}
+{{ $src := $image.Permalink }}
+{{ $widths := slice 480 800 1200 }}
+{{ $sizes := "(max-width: 640px) 90vw, (max-width: 1000px) 44vw, (max-width: 1500px) 28vw, 420px" }}
+{{ if .Featured }}
+    {{ $widths = slice 800 1200 1600 }}
+    {{ $sizes = "(max-width: 760px) 90vw, (max-width: 1500px) 44vw, 675px" }}
+{{ end }}
+{{ $variants := slice }}
+{{ if and $resource (reflect.IsImageResourceProcessable $resource) }}
+    {{ range $widths }}
+        {{ if lt . $resource.Width }}
+            {{ $variant := $resource.Resize (printf "%dx" .) }}
+            {{ if eq (len $variants) 0 }}{{ $src = $variant.RelPermalink }}{{ end }}
+            {{ $variants = $variants | append (printf "%s %dw" $variant.RelPermalink .) }}
+        {{ end }}
+    {{ end }}
+    {{ if and (gt (len $variants) 0) (le $resource.Width (index $widths (sub (len $widths) 1))) }}
+        {{ $variants = $variants | append (printf "%s %dw" $image.Permalink $resource.Width) }}
+    {{ end }}
+{{ end }}
+<img src="{{ $src }}" alt="{{ .Alt }}" decoding="async"
+    {{ with $image.Width }}width="{{ . }}"{{ end }} {{ with $image.Height }}height="{{ . }}"{{ end }}
+    {{ if .Featured }}loading="eager" fetchpriority="high"{{ else }}loading="lazy"{{ end }}
+    {{ with $variants }}srcset="{{ delimit . ", " }}" sizes="{{ $sizes }}"{{ end }}>

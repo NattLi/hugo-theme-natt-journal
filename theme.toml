@@ -1,0 +1,18 @@
+name = "Natt Journal"
+license = "GPL-3.0-only"
+licenselink = "https://github.com/NattLi/hugo-theme-natt-journal/blob/main/LICENSE"
+description = "A journal theme with a spacious image grid and a minimal navigation bar, built on Stack."
+homepage = "https://github.com/NattLi/hugo-theme-natt-journal"
+images = ["images/screenshot.png", "images/tn.png"]
+tags = ["blog", "journal", "responsive", "light", "dark"]
+features = ["search", "archives", "categories", "tags", "table of contents"]
+min_version = "0.157.0"
+
+[author]
+  name = "NattLi"
+  homepage = "https://github.com/NattLi"
+
+[original]
+  name = "Stack"
+  homepage = "https://github.com/CaiJimmy/hugo-theme-stack"
+  repo = "https://github.com/CaiJimmy/hugo-theme-stack"

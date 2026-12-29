@@ -1,0 +1,30 @@
+{{ $image := partial "helper/image" (dict "Image" .Params.image "Resources" .Resources "Context" .) }}
+{{ $alt := .Params.imagealt | default "" }}
+<article class="journal-entry{{ if not $image }} journal-entry-text{{ end }}">
+    {{ with $image }}
+        <div class="journal-entry-image">
+            {{ partial "journal/image.html" (dict "Image" . "Alt" $alt "Featured" false) }}
+        </div>
+    {{ else }}
+        <div class="journal-entry-image journal-entry-image-empty" aria-hidden="true">
+            <span class="journal-pixel-mark"></span>
+        </div>
+    {{ end }}
+    <div class="journal-entry-copy">
+        <h3><a class="journal-entry-link" href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+        {{ with .Description | default .Plain }}
+            <p class="journal-entry-excerpt">{{ . | truncate 110 }}</p>
+        {{ end }}
+        <div class="journal-entry-tags" role="group" aria-label="{{ T `journalCategoriesAndTags` }}">
+            {{ with .GetTerms "categories" }}
+                {{ with index . 0 }}<a class="journal-entry-tag journal-entry-tag-category" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}
+            {{ else }}
+                <span class="journal-entry-tag journal-entry-tag-category">{{ T "journalUncategorized" }}</span>
+            {{ end }}
+            {{ range first 2 (.GetTerms "tags") }}
+                <a class="journal-entry-tag" href="{{ .RelPermalink }}" rel="tag">{{ .LinkTitle }}</a>
+            {{ end }}
+        </div>
+        <time class="journal-entry-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01.02" }}</time>
+    </div>
+</article>

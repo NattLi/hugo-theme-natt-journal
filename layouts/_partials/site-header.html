@@ -1,0 +1,23 @@
+<header class="journal-header">
+    <div class="journal-header-inner">
+        {{ $journal := .Site.Params.journal | default dict }}
+        <a class="journal-mark" href="{{ .Site.Home.RelPermalink }}" aria-label="{{ .Site.Title }} · {{ T "journalHome" }}">
+            <img src="{{ ($journal.avatar | default "images/journal-mark.svg") | relURL }}" alt="" width="52" height="52">
+        </a>
+        <nav class="journal-navigation" aria-label="{{ T "journalMainNavigation" }}">
+            {{ $current := . }}
+            {{ range .Site.Menus.main }}
+                {{ $url := .URL | relURL }}
+                {{ $active := or ($current.IsMenuCurrent "main" .) (eq $current.RelPermalink $url) }}
+                <a href="{{ $url }}"{{ if $active }} class="is-current" aria-current="page"{{ end }}>{{ .Name }}</a>
+            {{ else }}
+                <a href="{{ .Site.Home.RelPermalink }}"{{ if .IsHome }} class="is-current" aria-current="page"{{ end }}>{{ T "journalHome" }}</a>
+            {{ end }}
+        </nav>
+        {{ if .Site.Params.colorScheme.toggle }}
+            <button id="dark-mode-toggle" class="scheme-toggle" type="button" aria-label="{{ T "journalToggleColorScheme" }}" title="{{ T "journalToggleColorScheme" }}">
+                <span class="scheme-icon" aria-hidden="true"></span>
+            </button>
+        {{ end }}
+    </div>
+</header>

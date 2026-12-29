@@ -1,0 +1,35 @@
+{{ $result := dict }}
+{{ if .Image }}
+    {{ $url := urls.Parse .Image }}
+    {{ $permalink := .Image }}
+    {{ $resource := false }}
+    {{ $remote := or (in (slice "https" "http") $url.Scheme) (strings.HasPrefix .Image "//") }}
+    {{ if $remote }}
+        {{ if not (strings.HasPrefix .Image "//") }}
+            {{ with try (resources.GetRemote $url (dict "timeout" (.Context.Site.Params.imageProcessing.external.timeout | default "5s"))) }}
+                {{ with .Err }}
+                    {{ warnf "Failed to fetch remote image %q: %s" $url . }}
+                {{ else with .Value }}
+                    {{ $resource = . }}
+                {{ end }}
+            {{ end }}
+        {{ end }}
+    {{ else }}
+        {{ $path := strings.TrimPrefix "/" .Image }}
+        {{ $resource = .Resources.Get $path }}
+        {{ if not $resource }}{{ $resource = resources.Get $path }}{{ end }}
+        {{ $permalink = $path | relURL }}
+    {{ end }}
+    {{ if $resource }}
+        {{ if and .Context.Site.Params.imageProcessing.autoOrient (reflect.IsImageResourceProcessable $resource) }}
+            {{ $resource = $resource | images.Filter images.AutoOrient }}
+        {{ end }}
+        {{ if not $remote }}{{ $permalink = $resource.RelPermalink }}{{ end }}
+    {{ end }}
+    {{ if and $resource (reflect.IsImageResourceWithMeta $resource) }}
+        {{ $result = dict "Resource" $resource "Permalink" $permalink "Height" $resource.Height "Width" $resource.Width }}
+    {{ else }}
+        {{ $result = dict "Resource" $resource "Permalink" $permalink "Height" nil "Width" nil }}
+    {{ end }}
+{{ end }}
+{{ return $result }}

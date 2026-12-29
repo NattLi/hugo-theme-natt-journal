@@ -1,0 +1,12 @@
+<footer class="site-footer journal-footer">
+    <div class="journal-footer-line">
+        <span class="journal-footer-brand">{{ .Site.Title }}<span aria-hidden="true">.</span></span>
+        {{ $year := now.Format "2006" }}
+        <span>© {{ with .Site.Params.footer.since }}{{ if ne (printf "%v" .) $year }}{{ . }}–{{ end }}{{ end }}{{ $year }}</span>
+    </div>
+    {{ with .Site.Params.footer.customText }}<p>{{ . }}</p>{{ end }}
+    <div class="journal-footer-credits">
+        <a href="https://gohugo.io/">Hugo</a> ·
+        Theme <a href="https://github.com/CaiJimmy/hugo-theme-stack">Stack</a> designed by <a href="https://jimmycai.com">Jimmy</a>
+    </div>
+</footer>

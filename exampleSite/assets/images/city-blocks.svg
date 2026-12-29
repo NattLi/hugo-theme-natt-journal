@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" role="img" aria-label="Geometric city buildings">
+  <defs>
+    <pattern id="windows" width="45" height="48" patternUnits="userSpaceOnUse"><path fill="#e6b878" d="M12 12h16v22H12z"/></pattern>
+    <pattern id="small" width="35" height="37" patternUnits="userSpaceOnUse"><path fill="#d8c5a3" d="M9 8h12v17H9z"/></pattern>
+    <pattern id="grain" width="13" height="13" patternUnits="userSpaceOnUse"><path d="M2 3h1m6 5h1" stroke="#3c302b" stroke-opacity=".13"/></pattern>
+  </defs>
+  <path fill="#dec9a5" d="M0 0h1200v850H0z"/>
+  <circle cx="920" cy="158" r="81" fill="#f1d8a5"/>
+  <path fill="#ae7660" d="M0 369h210v481H0zM55 323h111v46H55z"/>
+  <path fill="#bd896c" d="M180 268h270v582H180zM222 235h180v33H222z"/>
+  <path fill="url(#small)" d="M202 291h226v559H202z"/>
+  <path fill="#855343" d="M420 182h305v668H420zM454 145h237v37H454z"/>
+  <path fill="url(#windows)" d="M443 205h259v645H443z"/>
+  <path fill="#a86851" d="M725 315h247v535H725zM750 282h196v33H750z"/>
+  <path fill="url(#small)" d="M744 335h207v515H744z"/>
+  <path fill="#70493e" d="M960 249h240v601H960zM1001 215h169v34H1001z"/>
+  <path fill="url(#windows)" d="M982 272h218v578H982z"/>
+  <path fill="#644439" d="M0 754h1200v96H0z"/>
+  <path fill="url(#grain)" d="M0 0h1200v850H0z"/>
+</svg>

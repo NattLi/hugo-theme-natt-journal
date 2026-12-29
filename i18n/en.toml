@@ -1,0 +1,50 @@
+[journalSkipToContent]
+other = "Skip to content"
+
+[journalHome]
+other = "Home"
+
+[journalMainNavigation]
+other = "Main navigation"
+
+[journalToggleColorScheme]
+other = "Toggle light and dark mode"
+
+[journalIntroLabel]
+other = "Personal journal"
+
+[journalIntroSecondary]
+other = "Stories and notes"
+
+[journalAllPosts]
+other = "All posts"
+
+[journalMorePosts]
+other = "More posts"
+
+[journalSelectedStories]
+other = "Selected stories and notes"
+
+[journalMoreStories]
+other = "More stories and notes"
+
+[journalCategoriesAndTags]
+other = "Categories and tags"
+
+[journalUncategorized]
+other = "Notes"
+
+[journalReadStory]
+other = "Read story"
+
+[journalPagination]
+other = "Pagination"
+
+[journalPreviousPage]
+other = "Previous page"
+
+[journalNextPage]
+other = "Next page"
+
+[journalPageNumber]
+other = "Page %d"
