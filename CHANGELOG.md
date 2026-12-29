@@ -6,6 +6,8 @@ Changes to Moss Journal are recorded here. Releases use semantic versioning.
 
 ## Unreleased
 
+## 0.1.1 · 2026-12-29
+
 - Rename the theme display name to Moss Journal while keeping the module path.
 - Refresh the example homepage and preview images.
 - Clarify the design differences from Stack and use an absolute preview image URL for the Hugo Themes directory.

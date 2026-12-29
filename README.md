@@ -6,7 +6,7 @@ A Hugo journal theme built on [Stack](https://github.com/CaiJimmy/hugo-theme-sta
 
 Homepage preview captured from the Moss Journal example site. Image credits are in [NOTICE.md](NOTICE.md).
 
-The display name was previously Natt Journal. The Hugo module path remains unchanged. The published v0.1.0 release uses the previous display name.
+The display name was previously Natt Journal. The Hugo module path remains unchanged. The v0.1.0 release uses the previous display name.
 
 [中文说明](README.zh-CN.md)
 
@@ -48,7 +48,7 @@ Add the theme to the site's `hugo.toml`.
   path = "github.com/NattLi/hugo-theme-natt-journal"
 ```
 
-Once a release is published, pin it with `hugo mod get github.com/NattLi/hugo-theme-natt-journal@v0.1.0`. The module imports Stack v4.0.2. Commit the site's `go.mod` and `go.sum` with its configuration.
+Pin the release with `hugo mod get github.com/NattLi/hugo-theme-natt-journal@v0.1.1`. The module imports Stack v4.0.2. Commit the site's `go.mod` and `go.sum` with its configuration.
 
 To use an unpublished checkout in another Hugo site, add a local replacement after initializing the site module.
 

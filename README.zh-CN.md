@@ -33,7 +33,7 @@ hugo mod init example.org/my-blog
   path = "github.com/NattLi/hugo-theme-natt-journal"
 ```
 
-主题发布后可用 `hugo mod get github.com/NattLi/hugo-theme-natt-journal@v0.1.0` 固定版本。请提交站点的 `go.mod` 和 `go.sum`。
+使用 `hugo mod get github.com/NattLi/hugo-theme-natt-journal@v0.1.1` 固定版本。请提交站点的 `go.mod` 和 `go.sum`。
 
 尚未发布时，也可以在已初始化模块的站点中引用本地主题目录。
 
