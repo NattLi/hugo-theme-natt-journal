@@ -2,7 +2,7 @@
 
 [English roadmap](ROADMAP.md)
 
-Natt Journal 将 Natt Blog 2.2 的设计整理为可复用的 Hugo 主题。以下按优先级排列，不设固定日期。
+Moss Journal 将 Natt Blog 2.2 的设计整理为可复用的 Hugo 主题。以下按优先级排列，不设固定日期。
 
 ## 基础建设 · 进行中
 

@@ -1,4 +1,5 @@
 [module.hugoVersion]
+  extended = true
   min = "0.157.0"
 
 [[module.imports]]

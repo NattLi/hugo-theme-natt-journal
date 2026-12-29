@@ -1,10 +1,15 @@
 # 变更记录
 
-这里记录 Natt Journal 的变更。版本将采用语义化版本号。
+这里记录 Moss Journal 的变更。版本采用语义化版本号。
 
 [English changelog](CHANGELOG.md)
 
 ## 未发布
+
+- 主题展示名称改为 Moss Journal，模块地址保持原样。
+- 更新示例首页和预览图。
+- 补充与 Stack 的设计区别，使用可供 Hugo Themes 目录显示的截图链接。
+- 声明 Hugo Extended 要求并修正原主题作者信息。
 
 ## 0.1.0 · 2026-12-29
 

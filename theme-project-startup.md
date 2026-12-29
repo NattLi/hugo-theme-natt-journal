@@ -1,4 +1,4 @@
-# Natt Journal 主题项目启动文档
+# Moss Journal 主题项目启动文档
 
 本页保留项目启动时的设计与迁移计划。当前安装方式、进度和变更请参阅 [使用说明](README.zh-CN.md)、[路线图](ROADMAP.zh-CN.md)及[变更记录](CHANGELOG.zh-CN.md)。
 
@@ -6,7 +6,7 @@
 
 把 Natt Blog 的 2.2 设计整理成可供其他 Hugo 博客安装的主题。主题基于 Stack，保留 Stack 的文章、归档、搜索等能力，提供自己的首页、导航、配色和图片布局。
 
-建议仓库名为 `hugo-theme-natt-journal`。本文用 `github.com/NattLi/hugo-theme-natt-journal` 演示，创建仓库后请统一替换为实际地址。
+主题展示名称为 Moss Journal。现有仓库和模块地址为 `github.com/NattLi/hugo-theme-natt-journal`。
 
 本文件可直接复制到新仓库。当前博客继续独立维护，新主题成熟后再评估让博客通过模块引用它。
 

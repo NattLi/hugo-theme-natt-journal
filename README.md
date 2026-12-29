@@ -1,14 +1,20 @@
-# Natt Journal
+# Moss Journal
 
 A Hugo journal theme built on [Stack](https://github.com/CaiJimmy/hugo-theme-stack). It adds a spacious homepage, a compact navigation bar, a responsive image grid, and a green light and dark palette. Stack supplies article pages, archives, search, and other blog features.
 
-![Natt Journal demo homepage](images/screenshot.png)
+![Moss Journal demo homepage](https://raw.githubusercontent.com/NattLi/hugo-theme-natt-journal/main/images/screenshot.png)
 
-Homepage preview captured from the Natt Journal demo site. Image credits are in [NOTICE.md](NOTICE.md).
+Homepage preview captured from the Moss Journal example site. Image credits are in [NOTICE.md](NOTICE.md).
+
+The display name was previously Natt Journal. The Hugo module path remains unchanged. The published v0.1.0 release uses the previous display name.
 
 [中文说明](README.zh-CN.md)
 
 [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md)
+
+## Design
+
+Moss Journal gives Stack a journal focused homepage with a large title and introduction, a compact navigation bar, and a responsive image grid. The grid includes category and tag links, and an optional featured article can appear above it. Journal colors, avatar, and image corners can be configured for each site. Article pages, search, and archives continue to use Stack as their foundation.
 
 ## Requirements
 
@@ -160,6 +166,6 @@ The Stack `head/custom.html` partial remains available for site additions to the
 
 ## License and credits
 
-Natt Journal is distributed under GPL-3.0-only. See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md). Theme Stack was designed by [Jimmy Cai](https://jimmycai.com). The sample illustrations were created for this theme.
+Moss Journal is distributed under GPL-3.0-only. See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md). Theme Stack was designed by [Jimmy Cai](https://jimmycai.com). The sample illustrations were created for this theme.
 
-The preview images in `images/` are excluded from the GPL license. Their rights are described in [NOTICE.md](NOTICE.md).
+The preview images use the original illustrations in `exampleSite/`. See [NOTICE.md](NOTICE.md) for attribution.

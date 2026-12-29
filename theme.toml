@@ -1,4 +1,4 @@
-name = "Natt Journal"
+name = "Moss Journal"
 license = "GPL-3.0-only"
 licenselink = "https://github.com/NattLi/hugo-theme-natt-journal/blob/main/LICENSE"
 description = "A journal theme with a spacious image grid and a minimal navigation bar, built on Stack."
@@ -13,6 +13,6 @@ min_version = "0.157.0"
   homepage = "https://github.com/NattLi"
 
 [original]
-  name = "Stack"
+  author = "Jimmy Cai"
   homepage = "https://github.com/CaiJimmy/hugo-theme-stack"
   repo = "https://github.com/CaiJimmy/hugo-theme-stack"

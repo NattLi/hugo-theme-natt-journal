@@ -1,8 +1,10 @@
-# Natt Journal
+# Moss Journal
 
 基于 [Stack](https://github.com/CaiJimmy/hugo-theme-stack) 的 Hugo 随笔主题，提供宽幅首页、图片网格、导航、明暗配色和文章样式。文章、归档和搜索功能由 Stack 提供。
 
-![Natt Journal 示例首页](images/screenshot.png)
+![Moss Journal 示例首页](https://raw.githubusercontent.com/NattLi/hugo-theme-natt-journal/main/images/screenshot.png)
+
+主题原展示名为 Natt Journal，Hugo 模块地址保持原样。已发布的 v0.1.0 仍使用原展示名。
 
 [路线图](ROADMAP.zh-CN.md) · [变更记录](CHANGELOG.zh-CN.md)
 
@@ -78,4 +80,4 @@ hugo server
 
 主题采用 GPL-3.0-only。上游署名和修改记录见 [NOTICE.md](NOTICE.md)。
 
-`images/` 中的预览图片不适用主题的 GPL 许可。图片来源和权利说明见 [NOTICE.md](NOTICE.md)。
+`images/` 中的预览使用 `exampleSite/` 的原创插图。署名说明见 [NOTICE.md](NOTICE.md)。

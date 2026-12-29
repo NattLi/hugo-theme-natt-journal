@@ -2,7 +2,7 @@
 
 [中文路线图](ROADMAP.zh-CN.md)
 
-Natt Journal adapts the Natt Blog 2.2 design into a reusable Hugo theme. Milestones are ordered by priority and have no fixed dates.
+Moss Journal adapts the Natt Blog 2.2 design into a reusable Hugo theme. Milestones are ordered by priority and have no fixed dates.
 
 ## Foundation · in progress
 

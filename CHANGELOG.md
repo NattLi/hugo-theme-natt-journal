@@ -1,10 +1,15 @@
 # Changelog
 
-Changes to Natt Journal are recorded here. Releases will use semantic versioning.
+Changes to Moss Journal are recorded here. Releases use semantic versioning.
 
 [中文变更记录](CHANGELOG.zh-CN.md)
 
 ## Unreleased
+
+- Rename the theme display name to Moss Journal while keeping the module path.
+- Refresh the example homepage and preview images.
+- Clarify the design differences from Stack and use an absolute preview image URL for the Hugo Themes directory.
+- Declare the Hugo Extended requirement and correct the original author metadata.
 
 ## 0.1.0 · 2026-12-29
 
